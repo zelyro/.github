@@ -5,7 +5,9 @@
   <p><strong>Minimal, accessible UI components built for modern web apps.</strong></p>
 
   <p>
-    <a href="https://github.com/zelyro/ui"><img src="https://img.shields.io/badge/UI_Library-coming_soon-6366F1?style=flat-square" alt="UI Library" /></a>
+    <a href="https://www.npmjs.com/package/@zelyro/icons"><img src="https://img.shields.io/npm/v/@zelyro/icons?label=%40zelyro%2Ficons&color=6063EE&style=flat-square" alt="@zelyro/icons npm version" /></a>
+    <a href="https://zelyro-icons.pages.dev"><img src="https://img.shields.io/badge/Icons-152_outlined-4CD7F6?style=flat-square" alt="152 outlined icons" /></a>
+    <a href="https://github.com/zelyro/ui"><img src="https://img.shields.io/badge/UI_Library-coming_soon-A078FF?style=flat-square" alt="UI Library" /></a>
     <a href="https://github.com/zelyro"><img src="https://img.shields.io/badge/Open_Source-MIT-0EA5E9?style=flat-square" alt="MIT License" /></a>
   </p>
 </div>
@@ -18,10 +20,11 @@
 
 ## Projects
 
-| Repository | Description | Status |
-| :--- | :--- | :--- |
-| [`zelyro/ui`](https://github.com/zelyro/ui) | Core UI component library | `Planned` |
-| [`zelyro/.github`](https://github.com/zelyro/.github) | Organization profile & brand assets | `Active` |
+| Repository | Description | Links | Status |
+| :--- | :--- | :--- | :--- |
+| [`zelyro/icons`](https://github.com/zelyro/icons) | `@zelyro/icons` — 152 minimal `24×24` outlined SVG icons (Core, SaaS, Tech & AI, Office, Mystic) | [Gallery](https://zelyro-icons.pages.dev) · [npm](https://www.npmjs.com/package/@zelyro/icons) · [Figma](https://www.figma.com/design/dUM1jhwDuAZalMMf1i0skx) | `v0.6.0` |
+| [`zelyro/ui`](https://github.com/zelyro/ui) | Core UI component library | — | `Planned` |
+| [`zelyro/.github`](https://github.com/zelyro/.github) | Organization profile & brand assets | — | `Active` |
 
 ## Brand Assets
 
