@@ -6,7 +6,8 @@
 
   <p>
     <a href="https://www.npmjs.com/package/@zelyro/icons"><img src="https://img.shields.io/npm/v/@zelyro/icons?label=%40zelyro%2Ficons&color=6063EE&style=flat-square" alt="@zelyro/icons npm version" /></a>
-    <a href="https://zelyro-icons.pages.dev"><img src="https://img.shields.io/badge/Icons-152_outlined-4CD7F6?style=flat-square" alt="152 outlined icons" /></a>
+    <a href="https://zelyro-icons.pages.dev"><img src="https://img.shields.io/badge/Icons-159_outlined-4CD7F6?style=flat-square" alt="159 outlined icons" /></a>
+    <a href="https://zelyro-gantt.pages.dev"><img src="https://img.shields.io/badge/%40zelyro%2Fgantt-live_demo-22C55E?style=flat-square" alt="@zelyro/gantt live demo" /></a>
     <a href="https://github.com/zelyro/ui"><img src="https://img.shields.io/badge/UI_Library-coming_soon-A078FF?style=flat-square" alt="UI Library" /></a>
     <a href="https://github.com/zelyro"><img src="https://img.shields.io/badge/Open_Source-MIT-0EA5E9?style=flat-square" alt="MIT License" /></a>
   </p>
@@ -22,7 +23,8 @@
 
 | Repository | Description | Links | Status |
 | :--- | :--- | :--- | :--- |
-| [`zelyro/icons`](https://github.com/zelyro/icons) | `@zelyro/icons` — 152 minimal `24×24` outlined SVG icons (Core, SaaS, Tech & AI, Office, Mystic) | [Gallery](https://zelyro-icons.pages.dev) · [npm](https://www.npmjs.com/package/@zelyro/icons) · [Figma](https://www.figma.com/design/dUM1jhwDuAZalMMf1i0skx) | `v0.6.0` |
+| [`zelyro/icons`](https://github.com/zelyro/icons) | `@zelyro/icons` — 159 minimal `24×24` outlined SVG icons (Core, SaaS, Tech & AI, Office, Mystic) | [Gallery](https://zelyro-icons.pages.dev) · [npm](https://www.npmjs.com/package/@zelyro/icons) · [Figma](https://www.figma.com/design/dUM1jhwDuAZalMMf1i0skx) | `v0.7.0` |
+| [`zelyro/gantt`](https://github.com/zelyro/gantt) | `@zelyro/gantt` — Zero-dependency, framework-agnostic Gantt scheduling core with CPM, working calendars, `FS`/`SS`/`FF`/`SF` dependencies, virtualization & undo/redo | [Demo](https://zelyro-gantt.pages.dev) · [Specs](https://github.com/zelyro/gantt/blob/main/SPEC.md) | `v0.1.0` |
 | [`zelyro/ui`](https://github.com/zelyro/ui) | Core UI component library | — | `Planned` |
 | [`zelyro/.github`](https://github.com/zelyro/.github) | Organization profile & brand assets | — | `Active` |
 
